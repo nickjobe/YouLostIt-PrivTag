@@ -9,7 +9,10 @@ desired frequency of the I2C. The TIMINGR register was especially tricky since w
 resulted in at least a few NACKs. This problem disappeard once we changed the system clock to 8MHz to allow for the implementation of BLE.
 
 ### The Transaction Function
-The transaction function has two parts, transmission and reception. Since it is the microcontroller that will be transmitting and receiving, we followed these flow charts provided by the STM32L4 reference manual.
+The transaction function has two parts, transmission and reception. Since it is the microcontroller that will be transmitting and receiving, we followed these block diagrams provided by the STM32L4 reference manual
+and the byte sequences provided by a Texas Instruments document.
 
-![I2C Primary Transmission](../images/I2C_Primary_Transmission.png)
-![I2C Primary Reception](../images/!2C_Primary_Reception.png.png)
+| Transmission | Reception |
+|--------------|-----------|
+| ![I2C Primary Transmission](../images/I2C_Primary_Transmission.png) | ![I2C Primary Reception](../images/!2C_Primary_Reception.png) |
+| ![I2C Write Secondary](../images/I2C_Write_Secondary.png) | ![I2C Read Secondary](../images/I2C_Read_Secondary.png) |
