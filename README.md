@@ -20,8 +20,6 @@ Skills/Topics We Learned:
     - Digital logic observation (Digital Logic Analyzer)
  
   ## The Four Stages of Development
-  This project had 4 iterations spanning 10 weeks.
-
   1. [Board Familiarization](Process/Board%20Familiarization)
   2. [Basic Functionality](Process/)
   3. [Wireless Communication Implementation](Process/)
