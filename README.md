@@ -22,7 +22,7 @@ Skills/Topics We Learned:
 ## The Four Stages of Development
 This project was done in four iterations and are as follows:
   
-1. [Board Familiarization](iterations/Board%20Familiarization)
-2. [Basic Functionality](iterations/Basic%20Functionality)
-3. [Wireless Communication](iterations/Wireless%20Communication)
-4. [Power Optimization](iterations/Power%20Optimization)
+1. [Board Familiarization](iterations/Board%20Familiarization.md)
+2. [Basic Functionality](iterations/Basic%20Functionality.md)
+3. [Wireless Communication](iterations/Wireless%20Communication.md)
+4. [Power Optimization](iterations/Power%20Optimization.md)
