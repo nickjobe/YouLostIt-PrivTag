@@ -21,6 +21,6 @@ Skills/Topics We Learned:
  
   ## The Four Stages of Development
   1. [Board Familiarization](Stages/Board%20Familiarization)
-  2. [Basic Functionality](Stages/Basic%20Functionality)
-  3. [Wireless Communication](Stages/Wireless%20Communication)
-  4. [Power Optimization](Stages/Power%20Optimization)
+  1. [Basic Functionality](Stages/Basic%20Functionality)
+  1. [Wireless Communication](Stages/Wireless%20Communication)
+  1. [Power Optimization](Stages/Power%20Optimization)
