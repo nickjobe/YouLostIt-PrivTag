@@ -20,7 +20,9 @@ Skills/Topics We Learned:
     - Digital logic observation (Digital Logic Analyzer)
  
   ## The Four Stages of Development
-  1. [Board Familiarization](Stages/Board%20Familiarization)
-  1. [Basic Functionality](Stages/Basic%20Functionality)
-  1. [Wireless Communication](Stages/Wireless%20Communication)
-  1. [Power Optimization](Stages/Power%20Optimization)
+  This project was done in four iterations and are as follows:
+  
+  1. [Board Familiarization](iterations/Board%20Familiarization)
+  2. [Basic Functionality](iterations/Basic%20Functionality)
+  3. [Wireless Communication](iterations/Wireless%20Communication)
+  4. [Power Optimization](iterations/Power%20Optimization)
